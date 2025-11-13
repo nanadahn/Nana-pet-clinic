@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - Nana PetCare Clinic</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <h1>🐾 Nana PetCare Clinic</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="location.html">Location</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="index.html#booking-section">Book Appointment</a></li>
+      </ul>
+      <div class="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<section class="services-hero">
+  <div class="hero-text">
+    <h1>Our Services</h1>
+    <p>Providing comprehensive care and wellness for your beloved pets</p>
+  </div>
+</section>
+
+<section class="services-section">
+  <h2>What We Offer</h2>
+  <div class="cards-container">
+    <div class="card"><h3>🐶 Vaccination</h3><p>Routine vaccines to prevent diseases.</p></div>
+    <div class="card"><h3>🐱 Health Checkup</h3><p>Comprehensive checkups for pets.</p></div>
+    <div class="card"><h3>✂ Grooming & Spa</h3><p>Professional grooming services.</p></div>
+    <div class="card"><h3>🩺 Emergency Care</h3><p>24/7 emergency services.</p></div>
+    <div class="card"><h3>🦷 Dental Care</h3><p>Maintain oral health for pets.</p></div>
+    <div class="card"><h3>💊 Medication & Pharmacy</h3><p>Prescribed medicines and wellness products.</p></div>
+  </div>
+</section>
+
+<section class="booking-section">
+  <h2>Book an Appointment</h2>
+  <button id="openModalBtn">Book Now</button>
+</section>
+
+<!-- Booking Modal + Confirmation Overlay (same as index.html) -->
+<div id="appointmentModal" class="modal">
+  <div class="modal-content">
+    <span class="close-btn" id="closeModalBtn">&times;</span>
+    <h3>Book an Appointment</h3>
+    <form id="appointmentForm">
+      <label for="userName">Your Name:</label>
+      <input type="text" id="userName" placeholder="Enter your name" required>
+      <label for="petName">Pet's Name:</label>
+      <input type="text" id="petName" placeholder="Enter your pet's name" required>
+      <label for="address">Address:</label>
+      <input type="text" id="address" placeholder="Enter your address" required>
+      <label for="date">Appointment Date:</label>
+      <input type="date" id="date" required>
+      <label for="time">Appointment Time:</label>
+      <input type="time" id="time" required>
+      <button type="submit">Confirm Booking</button>
+    </form>
+  </div>
+</div>
+
+<div id="confirmationOverlay" class="confirmation-overlay" style="display:none;">
+  <div class="confirmation-message">
+    <h2>🎉 Booking Confirmed!</h2>
+    <p>Thank you for choosing Nana PetCare Clinic.<br>You’ll be redirected shortly...</p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 Nana PetCare Clinic | Contact us: info@petcare.com | +1 234 567 890</p>
+</footer>
+</body>
+</html>
